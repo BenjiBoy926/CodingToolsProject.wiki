@@ -1,0 +1,3 @@
+# Variable Components
+
+Supposed that a script on a game object called "GameManager" would like to access the health of some script on another game object called "Player".  The typical strategy is to create a script called "GameManager" and give it a reference to some specified script called "PlayerHealth".  Then, the GameManager can check some integer variable in the script and define functions for how it responds to seeing different values.
